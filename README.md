@@ -4,6 +4,16 @@ macOS Finder Quick Actions for Google Drive for desktop.
 
 Right-click a synced Google Drive file or folder, copy its Google Drive link, and optionally change sharing permissions without opening drive.google.com.
 
+## GUI Preview
+
+Finder Quick Actions:
+
+![Finder Quick Actions menu showing Copy Google Drive Link actions](docs/images/finder-quick-actions.png)
+
+Permission picker:
+
+![Google Drive Link permission picker dialog](docs/images/permission-picker.png)
+
 ## Features
 
 - Adds Finder Quick Actions:
