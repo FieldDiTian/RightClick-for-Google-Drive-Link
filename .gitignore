@@ -1,0 +1,8 @@
+.DS_Store
+*.log
+tmp/
+.env
+
+# Never commit local OAuth credentials or generated user config.
+rclone.conf
+.config/
